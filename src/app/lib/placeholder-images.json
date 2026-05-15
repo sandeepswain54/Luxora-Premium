@@ -1,0 +1,29 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-abstract",
+      "description": "Abstract futuristic digital landscape",
+      "imageUrl": "https://picsum.photos/seed/luxora-hero/1200/800",
+      "imageHint": "futuristic technology"
+    },
+    {
+      "id": "testimonial-1",
+      "description": "Executive portrait",
+      "imageUrl": "https://picsum.photos/seed/exec1/200/200",
+      "imageHint": "professional person"
+    },
+    {
+      "id": "testimonial-2",
+      "description": "Tech entrepreneur",
+      "imageUrl": "https://picsum.photos/seed/exec2/200/200",
+      "imageHint": "tech person"
+    },
+    {
+      "id": "testimonial-3",
+      "description": "Project manager",
+      "imageUrl": "https://picsum.photos/seed/exec3/200/200",
+      "imageHint": "office worker"
+    }
+  ]
+}
